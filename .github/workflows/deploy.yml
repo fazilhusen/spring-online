@@ -29,7 +29,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
-    environment: production
+    environment: "api fazilhusen"
     steps:
       - name: Download JAR artifact
         uses: actions/download-artifact@v4
