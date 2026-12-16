@@ -53,5 +53,5 @@ jobs:
           username: ubuntu
           key: ${{ secrets.VM_SSH_KEY }}
           script: |
-            mv /home/ubuntu/apps/*.jar /home/ubuntu/apps/app.jar
+            mv /home/ubuntu/apps/rest-service-*.jar /home/ubuntu/apps/app.jar
             sudo systemctl restart myapp
